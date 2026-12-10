@@ -282,3 +282,34 @@ a { color: inherit; }
 @media (max-width: 479px) {
   .project-grid { grid-template-columns: 1fr; }
 }
+
+/* ===== responsive (max-width: 799px) ===== */
+
+@media (max-width: 799px) {
+  .header-inner { flex-wrap: wrap; }
+  .header-contact { flex-wrap: wrap; }
+  .layout .container { flex-direction: column; }
+  .layout-side { width: auto; }
+  .sidebar { border-left: 0; border-top: 1px solid var(--sidebar-border); }
+  .tl-marker { width: 8px; }
+  .tl-logo { width: 26px; height: 22px; }
+  .tl-logo img { max-width: 26px; max-height: 22px; }
+  .skill-chip img { width: 14px; height: 14px; }
+}
+
+/* ===== print ===== */
+
+@media print {
+  body { background: #fff; color: #000; }
+  .site-header { background: #fff; color: #000; padding: 0 0 12px; }
+  .header-role, .header-loc { color: #333; }
+  .chip { background: none; color: #000; border-radius: 0; padding: 0; }
+  .chip img, .chip svg { display: none; }
+  .tl-line { width: 1px; background: #999; }
+  .tl-logo, .tl-logo img, .edu-logo, .edu-logo img {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .project-card { background: none; border: 1px solid #999; }
+  .tl-entry, .project-card, .side-section { break-inside: avoid; }
+}
