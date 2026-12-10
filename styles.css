@@ -310,6 +310,7 @@ a { color: inherit; }
     print-color-adjust: exact;
     -webkit-print-color-adjust: exact;
   }
+  .tl-dot--current { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
   .project-card { background: none; border: 1px solid #999; }
   .tl-entry, .project-card, .side-section { break-inside: avoid; }
 }
