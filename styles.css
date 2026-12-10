@@ -117,4 +117,72 @@ a { color: inherit; }
 
 #projects { padding: 8px 0 32px; }
 
+
+/* ===== experience timeline ===== */
+
+.layout .container { display: flex; gap: 28px; align-items: flex-start; }
+.layout-main { flex: 1; min-width: 0; }
+
+.timeline { margin-top: 4px; }
+
+.tl-entry { display: flex; gap: 10px; margin-top: 9px; }
+.timeline .tl-entry:first-child { margin-top: 0; }
+
+.tl-marker { width: 10px; flex-shrink: 0; position: relative; }
+
+.tl-line {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: -9px;
+  width: 2px;
+  background: var(--green-200);
+  transform: translateX(-50%);
+}
+
+.tl-line--stub { bottom: auto; height: 2px; }
+
+.tl-dot {
+  position: absolute;
+  left: 50%;
+  top: 2px;
+  transform: translateX(-50%);
+  width: 10px;
+  height: 10px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--dot-border);
+}
+
+.tl-dot--current {
+  background: var(--green-700);
+  border-color: #fff;
+  box-shadow: 0 0 0 1px var(--green-700);
+}
+
+.tl-dot--plain { border-color: #c5cdc8; }
+
+.tl-body { flex: 1; min-width: 0; }
+
+.tl-head { display: flex; align-items: center; gap: 10px; }
+
+.tl-logo {
+  width: 32px;
+  height: 26px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tl-logo img { max-width: 32px; max-height: 26px; object-fit: contain; }
+
+.tl-role { margin: 0; font-size: 15px; font-weight: 600; color: #14201a; }
+
+.tl-meta { margin: 1px 0 0; font-size: 12.5px; color: #67716c; }
+
+.tl-bullets { margin: 6px 0 0; padding-left: 18px; line-height: 1.45; font-size: 13.5px; color: #333; }
+
+.tl-earlier { margin: 0; font-size: 13px; color: #67716c; line-height: 14px; }
 .layout { padding: 16px 0 8px; }
