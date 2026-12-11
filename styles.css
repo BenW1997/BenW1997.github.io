@@ -247,6 +247,7 @@ a { color: inherit; }
   grid-template-columns: repeat(4, 1fr);
   gap: 14px;
   margin-top: 4px;
+  align-items: start;
 }
 
 .project-card {
